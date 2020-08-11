@@ -1,0 +1,61 @@
+**Note:** All the functions in the Altis Consent plugin use the `Altis\Consent` namespace except where noted.
+
+## `load_consent_banner`
+
+Loads the templates used to display the cookie consent banner. The path to the banner can be customized using the [`altis.consent.consent_banner_path`]() filter.
+
+* Uses [`load_template`]()
+* Uses [`cookie_consent_saved`]()
+* Uses [`should_display_banner`]()
+
+## `consent_cookie_saved`
+
+Checks if the client machine has any stored `wp_consent_*` cookies.
+
+* Uses [`WP_CONSENT_API`]()
+
+### Return
+_(bool)_ Returns true if consent has been given previously and the consent cookie is not expired.
+
+## `get_consented_categories`
+
+Gets an array of cookie consent categories that have consent. An list of categories that are considered to be _always allowed_ can be filtered using the [`altis.consent.allowlisted_categories`]() filter. The default categories that are always allowed are `functional` and `statistics-anonymous`.
+
+* Uses [`WP_CONSENT_API`]()
+* Uses [`wp_has_consent`]()
+
+### Return
+_(array)_ Returns an array of all the cookie categories for which consent has been given.
+
+## `register_cookie`
+
+Wraps around `wp_add_cookie_info` to pass in intelligent defaults as well as ensuring that the consent cookie expiration matches the expiration set in the Altis Privacy options page.
+
+### Parameters
+
+**`$args`** _(array)_ An array of arguments to pass to `wp_add_cookie_info`. Accepted arguments are:
+
+- `name` _(string)_ (Required) The name of the cookie.
+- `plugin_or_service` _(string)_ (Required) Plugin or service that sets cookie (e.g. Google Maps).
+- `category` _(string)_  (Required) One of `'functional'`, `'preferences'`, `'statistics-anonymous'`, `'statistics'`, or `'marketing'`.
+- `function` _(string)_ What the cookie is meant to do (e.g. 'Store a unique User ID').
+- `collected_personal_data` _(string)_ Type of personal data that is collected. Only needs to be filled in if `is_personal_data` is `true`.
+- `member_cookie` _(bool)_ Whether the cookie is relevant for members of the site only.
+- `administrator_cookie` _(bool)_ Whether the cookie is relevant for administrators only.
+- `type` _(string)_ One of `'HTTP'`, `'LOCALSTORAGE'`, or `'API'`.
+- `domain` _(string|bool)_ (Optional) Domain on which the cookie is set. Defaults to the current site URL.
+
+* Uses [`Settings\get_consent_option`]()
+* Uses [`wp_parse_args`]()
+* Uses [`WP_Error`]()
+* Uses [`wp_add_cookie_info`]()
+
+## `should_display_banner`
+
+Determines whether the banner should be displayed. Uses the `display_banner` setting defined in the admin but can be filtered by using the [`altis.consent.should_display_banner`]() filter.
+
+* Uses [`Settings\get_consent_option`]()
+
+### Return
+
+_(bool)_ Whether the banner should be displayed.
