@@ -59,3 +59,21 @@ Determines whether the banner should be displayed. Uses the `display_banner` set
 ### Return
 
 _(bool)_ Whether the banner should be displayed.
+
+## `Settings\get_consent_option`
+
+**Note:** Defined in the `Altis\Consent\Settings` namespace.
+
+Get a specific consent option, if one exists. If no parameters are passed, returns all the saved consent option values.
+
+* Uses [`get_option`]()
+
+### Parameters
+
+**`$option`** _(mixed)_ (Optional) A consent option name. The option must exist in the `cookie_consent_options` group. Default is an empty string. If no value is passed, all the saved `cookie_consent_options` option values will be returned.
+
+**`$default`** _(mixed)_ (Optional) A default value to return if no option for that value has been set. Default is an empty string. Requires an `$option` parameter to be passed.
+
+### Return
+
+_(mixed)_ The value for the requested option, or an array of all `cookie_consent_options` if nothing was passed.
