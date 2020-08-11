@@ -4,7 +4,7 @@
 
 Loads the templates used to display the cookie consent banner. The path to the banner can be customized using the [`altis.consent.consent_banner_path`]() filter.
 
-* Uses [`load_template`]()
+* Uses [`load_template`](https://developer.wordpress.org/reference/functions/load_template/)
 * Uses [`cookie_consent_saved`]()
 * Uses [`should_display_banner`]()
 
@@ -45,16 +45,16 @@ Wraps around `wp_add_cookie_info` to pass in intelligent defaults as well as ens
 - `type` _(string)_ One of `'HTTP'`, `'LOCALSTORAGE'`, or `'API'`.
 - `domain` _(string|bool)_ (Optional) Domain on which the cookie is set. Defaults to the current site URL.
 
-* Uses [`Settings\get_consent_option`]()
-* Uses [`wp_parse_args`]()
-* Uses [`WP_Error`]()
+* Uses [`Settings\get_consent_option`](#settingsget_consent_option)
+* Uses [`wp_parse_args`](https://developer.wordpress.org/reference/functions/wp_parse_args/)
+* Uses [`WP_Error`](https://developer.wordpress.org/reference/classes/wp_error/)
 * Uses [`wp_add_cookie_info`]()
 
 ## `should_display_banner`
 
 Determines whether the banner should be displayed. Uses the `display_banner` setting defined in the admin but can be filtered by using the [`altis.consent.should_display_banner`]() filter.
 
-* Uses [`Settings\get_consent_option`]()
+* Uses [`Settings\get_consent_option`](#settingsget_consent_option)
 
 ### Return
 
@@ -66,7 +66,7 @@ _(bool)_ Whether the banner should be displayed.
 
 Get a specific consent option, if one exists. If no parameters are passed, returns all the saved consent option values.
 
-* Uses [`get_option`]()
+* Uses [`get_option`](https://developer.wordpress.org/reference/functions/get_option/)
 
 ### Parameters
 
