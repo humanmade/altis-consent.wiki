@@ -52,7 +52,7 @@ Wraps around `wp_add_cookie_info` to pass in intelligent defaults as well as ens
 
 ## `should_display_banner`
 
-Determines whether the banner should be displayed. Uses the `display_banner` setting defined in the admin but can be filtered by using the [`altis.consent.should_display_banner`]() filter.
+Determines whether the banner should be displayed. Uses the `display_banner` setting defined in the admin but can be filtered by using the [`altis.consent.should_display_banner`](../Altis-Consent-Filter-Reference#altisconsentshould_display_banner) filter.
 
 * Uses [`Settings\get_consent_option`](#settingsget_consent_option)
 
