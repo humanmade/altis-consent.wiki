@@ -77,3 +77,13 @@ Get a specific consent option, if one exists. If no parameters are passed, retur
 ### Return
 
 _(mixed)_ The value for the requested option, or an array of all `cookie_consent_options` if nothing was passed.
+
+## `Settings\get_default_banner_message`
+
+**Note:** Defined in the `Altis\Consent\Settings` namespace.
+
+Gets the default banner message. Filterable with the [`altis.consent.default_banner_message`](../Altis-Consent-Filter-Reference#altisconsentdefault_banner_message) filter.
+
+### Return
+
+_(string)_ The default cookie consent banner message.
