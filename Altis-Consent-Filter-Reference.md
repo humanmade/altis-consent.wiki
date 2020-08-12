@@ -9,6 +9,7 @@ An array of always allowed consent categories.
 ### Source
 
 File: [`inc/namespace.php`](https://github.com/humanmade/altis-consent/blob/master/inc/namespace.php)
+File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
 
 ## `altis.consent.consent_settings_fields`
 
@@ -52,3 +53,149 @@ $options = [
 ### Source
 
 File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
+
+## `altis.consent.privacy_policy_message`
+
+The actual text that displays above the Privacy Policy Page setting on the Privacy page. This language can be altered or removed entirely using this filter. The original text that displays duplicates the text that existed on the original WordPress core Privacy page.
+
+### Parameters
+
+**`$privacy_message`** _(string)_ The message to display above the Privacy Policy Page setting.
+
+### Source
+
+File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
+
+## `altis.consent.validate_privacy_options`
+
+The Altis Privacy page saved options. If you create new options for the Privacy page, you must use this filter to add and validate that new option data.
+
+### Parameters
+
+**`$validated`** _(array)_ An array of validated data.  
+
+**`$dirty`** _(array)_ An array of unvalidated data.
+
+### Source
+
+File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
+
+## `altis.consent.default_banner_message`
+
+The default cookie consent banner message. This is the text that appears in the WordPress WYSIWYG editor on the Altis Privacy page by default, before it's been saved. 
+
+### Parameters
+
+**`$default_message`** _(string)_ The default cookie consent banner message.
+
+### Source
+
+File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
+
+## `altis.consent.consent_banner_path`
+
+The path to the consent banner template. Within the Altis Consent module, this template loads all the other templates. Overriding this setting allows you to create your own custom banner templates
+
+### Parameters
+
+**`$template_path`** The path to the consent banner template.
+
+### Source
+
+File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
+
+## `altis.consent.should_display_banner`
+
+Whether to display the banner. This filter defaults to the value of the `display_banner` setting, or `false` if that's not set. Using this filter allows you to hijack the display of the banner based on external logic.
+
+### Parameters
+
+**`$display_banner`** _(bool)_ Whether to display the banner. Defaults to the stored `display_banner` value, or `false` if unset.
+
+### Source
+
+File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
+
+## `altis.consent.no_option_saved_message`
+
+The message that displays in the `consent-banner.php` template if no consent options have been saved in the admin. This message can potentially be overridden if using your own templates (see [`altis.consent.consent_banner_path`](#altisconsentconsent_banner_path)).
+
+### Parameters
+
+**`$no_option_saved_message`** The message to output when no consent option has been saved.
+
+### Source
+
+File: [`tmpl/consent-banner.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/consent-banner.php)
+
+## `altis.consent.preferences_updated_message`
+
+The message that displays when a user saves their cookie consent preference. This message can potentially be overridden if using your own templates (see [`altis.consent.consent_banner_path`](#altisconsentconsent_banner_path)).
+
+### Parameters
+
+**`$preferences_updated_message`** The message to display when cookie preferences have been saved.
+
+### Source
+
+File: [`tmpl/consent-updated.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/consent-updated.php)
+
+## `altis.consent.apply_cookie_preferences_button_text`
+
+The button text for the Apply Changes button, when cookie category preferences are displayed. This message can potentially be overridden if using your own templates (see [`altis.consent.consent_banner_path`](#altisconsentconsent_banner_path)) or if categories are not displayed as part of the cookie consent banner.
+
+### Parameters
+
+**`$apply_changes_button_text`** _(string)_ The button text to apply cookie preference changes.
+
+### Source
+
+File: [`tmpl/cookie-preferences.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/cookie-preferences.php)
+
+## `altis.consent.cookie_consent_policy_link_text`
+
+The hyperlinked message that links to the Cookie Policy page. Defaults to "Read our cookie policy". This message can potentially be overridden if using your own templates (see [`altis.consent.consent_banner_path`](#altisconsentconsent_banner_path)).
+
+### Parameters
+
+**`$cookie_policy_link_text`** _(string)_ The text to link to the cookie policy page.
+
+### Source
+
+File: [`tmpl/cookie-consent-policy.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/cookie-consent-policy.php)
+
+## `altis.consent.accept_all_cookies_button_text`
+
+The text to display in the "accept all cookies" button. This message can potentially be overridden if using your own templates (see [`altis.consent.consent_banner_path`](#altisconsentconsent_banner_path)).
+
+### Parameters
+
+**`$accept_all_cookies_text`** _(string)_ The "accept all cookies" button text.
+
+### Source
+
+File: [`tmpl/button-row.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/button-row.php)
+
+## `altis.consent.accept_only_functional_cookies_button_text`
+
+The text to display in the "accept only functional cookies" button. This message can potentially be overridden if using your own templates (see [`altis.consent.consent_banner_path`](#altisconsentconsent_banner_path)).
+
+### Parameters
+
+**`$accept_functional_cookies`** _(string)_ The "accept only functional cookies" button text.
+
+### Source
+
+File: [`tmpl/button-row.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/button-row.php)
+
+## `altis.consent.cookie_preferences_button_text`
+
+The text to display in the "cookie preferences" button. This message can potentially be overridden if using your own templates (see [`altis.consent.consent_banner_path`](#altisconsentconsent_banner_path)) or if cookie consent categories are not displayed.
+
+### Parameters
+
+**`$cookie_preferences_button_text`** _(string)_ The "cookie preferences" button text.
+
+### Source
+
+File: [`tmpl/button-row.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/button-row.php)
