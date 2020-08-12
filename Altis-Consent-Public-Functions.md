@@ -5,8 +5,8 @@
 Loads the templates used to display the cookie consent banner. The path to the banner can be customized using the [`altis.consent.consent_banner_path`]() filter.
 
 * Uses [`load_template`](https://developer.wordpress.org/reference/functions/load_template/)
-* Uses [`cookie_consent_saved`]()
-* Uses [`should_display_banner`]()
+* Uses [`cookie_consent_saved`](#consent_cookie_saved)
+* Uses [`should_display_banner`](#should_display_banner)
 
 ## `consent_cookie_saved`
 
