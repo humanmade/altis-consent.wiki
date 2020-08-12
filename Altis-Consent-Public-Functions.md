@@ -19,7 +19,7 @@ _(bool)_ Returns true if consent has been given previously and the consent cooki
 
 ## `get_consented_categories`
 
-Gets an array of cookie consent categories that have consent. An list of categories that are considered to be _always allowed_ can be filtered using the [`altis.consent.allowlisted_categories`]() filter. The default categories that are always allowed are `functional` and `statistics-anonymous`.
+Gets an array of cookie consent categories that have consent. An list of categories that are considered to be _always allowed_ can be filtered using the [`altis.consent.allowlisted_categories`](../Altis-Consent-Filter-Reference#altisconsentallowlisted_categories) filter. The default categories that are always allowed are `functional` and `statistics-anonymous`.
 
 * Uses [`WP_CONSENT_API`]()
 * Uses [`wp_has_consent`]()
