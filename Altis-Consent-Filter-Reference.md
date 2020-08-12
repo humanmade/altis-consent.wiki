@@ -116,6 +116,18 @@ Whether to display the banner. This filter defaults to the value of the `display
 
 File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
 
+## `altis.consent.consent_updated_template_path`
+
+The template that displays the "preferences updated" messaging after it's been saved.
+
+### Parameters
+
+**`$consent_updated_template_path`** The path to the consent updated template.
+
+### Source
+
+File: [`tmpl/consent-banner.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/consent-banner.php)
+
 ## `altis.consent.no_option_saved_message`
 
 The message that displays in the `consent-banner.php` template if no consent options have been saved in the admin. This message can potentially be overridden if using your own templates (see [`altis.consent.consent_banner_path`](#altisconsentconsent_banner_path)).
@@ -127,6 +139,30 @@ The message that displays in the `consent-banner.php` template if no consent opt
 ### Source
 
 File: [`tmpl/consent-banner.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/consent-banner.php)
+
+## `altis.consent.cookie_preferences_template_path`
+
+The path to the cookie preferences template. Only displayed if banner options have been saved and the setting is not set to `none`.
+
+### Parameters
+
+**`$cookie_preferences_template_path`** _(string)_ The path to the cookie preferences template.
+
+### Source
+
+File: [`tmpl/consent-banner.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/consent-banner.php)
+
+## `altis.consent.button_row_template_path`
+
+The path to the template that includes the buttons and messaging of the banner.
+
+### Source
+
+File: [`tmpl/consent-banner.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/consent-banner.php)
+
+### Parameters
+
+**`$button_row_template_path`** _(string)_ The path to the button row template.
 
 ## `altis.consent.preferences_updated_message`
 
@@ -163,6 +199,18 @@ The hyperlinked message that links to the Cookie Policy page. Defaults to "Read 
 ### Source
 
 File: [`tmpl/cookie-consent-policy.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/cookie-consent-policy.php)
+
+## `altis.consent.cookie_consent_policy_template_path`
+
+The path to the cookie consent policy template. This template displays the link to the cookie policy page if a cookie policy page has been set in the Altis Privacy options.
+
+### Parameters
+
+**`$cookie_consent_policy_path`** _(string)_ The path to the cookie consent policy template.
+
+### Source
+
+File: [`tmpl/button-row.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/button-row.php)
 
 ## `altis.consent.accept_all_cookies_button_text`
 
