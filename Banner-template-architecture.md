@@ -4,6 +4,20 @@ The Altis Consent module comes with a default banner that can be customized via 
 
 The default banner templates are located in the `/tmpl` directory. 
 
+## Overriding the default templates
+
+Overriding the default templates is easy. You can either override all of them using the [`altis.consent.consent_banner_path` filter](../Altis-Consent-Filter-Reference#altisconsentconsent_banner_path) and defining the path to your main consent banner template file. Or you can override individual templates, keeping the others, by using the filters for the given template path (see below).
+
+### Example
+
+```php
+// Override all the built-in templates.
+add_filter( 'altis.consent.consent_banner_path', get_template_directory() . 'path/to/your/template.php' );
+
+// Override an individual template.
+add_filter( 'altis.consent.cookie_preferences_template_path', get_template_directory() . 'path/to/your/template.php' );
+```
+
 ## Template files
 
 ### `consent-banner.php`
