@@ -6,7 +6,11 @@
 
 ## What is the Altis Consent module?
 
-Altis Consent is a centralized way for your site's users to manage how they want their data to be handled on your website. More than simply clicking a button to acknowledge that cookies will be used regardless, the Consent module allows a site's visitors to control the _types_ of data that can be stored and shared if you choose to offer that level of control.
+Altis Consent module provides a site administrator with a centralized and consistent way of obtaining data privacy consent from their site's users/visitors. Data privacy consent refers to how user data is tracked, collected, or stored on a website. 
+
+A website uses cookies to track user behaviour on the website. Web cookies can be of three types: session, persistent and third party. Depending on their function, these cookies can further be categorized into functional or operational cookies, marketing or personalized cookies, third party cookies and their sub-categories. While functional cookies are necessary for a smooth user experience, other cookies such as marketing cookies that track user preferences are not essential for a website's performance. General Data Protection Regulation (GDPR)that governs user data privacy and protection stipulates that businesses require appropriate consent from website visitors before they are served any such cookies. Thus, we created this module to help website admins readily obtain consent from their website visitors for various cookies that will be served on thier website.           
+
+More than simply clicking a button to acknowledge that cookies will be used regardless, the Consent module allows a site's visitors to control the _types_ of data that can be stored and shared if you choose to offer that level of control.
 
 ## How does it work?
 
