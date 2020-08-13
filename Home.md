@@ -1,1 +1,21 @@
-Welcome to the Altis Consent wiki!
+<h1 align="center"><img src="https://make.hmn.md/altis/Altis-logo.svg" width="89" alt="Altis" /> Consent</h1>
+
+<p align="center">Enhanced user privacy and consent controls for <strong><a href="https://altis-dxp.com/">Altis</a></strong>.</p>
+
+<p align="center"><a href="https://packagist.org/packages/altis/consent"><img alt="Packagist Version" src="https://img.shields.io/packagist/v/altis/consent.svg"></a></p>
+
+## What is the Altis Consent module?
+
+Altis Consent is a centralized way for your site's users to manage how they want their data to be handled on your website. More than simply clicking a button to acknowledge that cookies will be used regardless, the Consent module allows a site's visitors to control the _types_ of data that can be stored and shared if you choose to offer that level of control.
+
+## How does it work?
+
+Altis Consent is based on an API that was designed to handle how cookies and other types of data stored locally on a user's computer are registered in the code. By creating a registry of cookies and local storage, and defining what those cookies are used for, the API allows the software to intelligently use only those cookies that a user has granted access to. 
+
+In order for this to work, all cookies and local storage used on a site must be registered in this way using the developer documentation Altis provides.
+
+## What does it do?
+
+Out of the box, the Consent module handles all first-party cookies and local storage data. Controls are provided on the Privacy page in the admin to handle storing the site's Privacy Policy page and Cookie Policy page, as well as options to control whether to grant the user the ability to select which types of cookies to consent to, or to just give them the option to allow all cookies or only functional cookies. The exact messaging of a cookie consent banner is also provided as well as control over whether to display a banner or not.
+
+In addition, a robust templating system and dozens of filters allow development teams to fully customize the options or the display of the banner, or only customize certain specific elements, based on a site's needs.
