@@ -29,7 +29,7 @@ In addition, a robust templating system and dozens of filters allow development 
 The API allows management of third party cookies if it is configured so. Refer Developer Docs to see how this can be done. 
 
 ## Will Altis track my user data through its personalization features?
-Altis' personalization features track user data that comprise first-party cookies and those will be treated as explained . 
+Altis' personalization features track user data that comprise first-party cookies and those will be treated as explained above. 
 
 ## Does the API help categorize the type of cookies?
 Out of the box, five categories are provided functional, marketing, statistics, statistics-anonymous and preferences. More categories can be added via a filter as explained in the Dev Docs.
