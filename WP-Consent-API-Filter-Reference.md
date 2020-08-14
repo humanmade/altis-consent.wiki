@@ -45,3 +45,19 @@ The active consent type, e.g. `optin` or `optout`. Sets the consent type to be u
 ### Source
 
 File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
+
+## `wp_has_consent`
+
+Whether a particular consent category is allowed.
+
+### Parameters
+
+**`$has_consent`** _(bool)_ Whether consent has been granted for the category.
+
+**`$category`** _(string)_ The consent category being checked.
+
+**`$requested_by`** _(false|string)_ If passed, the plugin checking for consent. Allows for specific plugins to block (or allow) consent.
+
+### Source
+
+File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
