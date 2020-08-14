@@ -60,6 +60,19 @@ Determines whether the banner should be displayed. Uses the `display_banner` set
 
 _(bool)_ Whether the banner should be displayed.
 
+## get_cookie_policy_url
+
+Retrieves the URL to the cookie policy page. Can be filtered by the [`altis.consent.cookie_policy_url`](../Altis-Consent-Filter-Reference#altisconsentcookie_policy_url) filter.
+
+* Uses [`Settings\get_consent_option`](#settingsget_consent_option)
+* Uses [`get_post_type`](http://developer.wordpress.org/reference/functions/get_post_type/)
+* Uses [`get_permalink`](http://developer.wordpress.org/reference/functions/get_permalink/)
+* Uses [`get_page_uri`](http://developer.wordpress.org/reference/functions/get_page_uri/)
+
+### Return
+
+_(string)_ The cookie policy page URL.
+
 ## `Settings\get_consent_option`
 
 **Note:** Defined in the `Altis\Consent\Settings` namespace.
