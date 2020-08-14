@@ -33,3 +33,15 @@ An array of available consent categories. Default list of categories is `functio
 ### Source
 
 File: [`wp-consent-level-api/config.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/config.php)
+
+## `wp_get_consent_type`
+
+The active consent type, e.g. `optin` or `optout`. Sets the consent type to be used on the site.
+
+### Parameters
+
+**`$consent_type`** _(false|string)_ The consent type, defaults to `false`.
+
+### Source
+
+File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
