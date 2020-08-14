@@ -33,10 +33,3 @@ An array of available consent categories. Default list of categories is `functio
 ### Source
 
 File: [`wp-consent-level-api/config.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/config.php)
-
-
-**`$consent_values`** _(array)_ An array of active consent values.
-
-### Source
-
-File: [`wp-consent-level-api/config.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/config.php)
