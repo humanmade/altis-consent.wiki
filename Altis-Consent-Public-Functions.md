@@ -60,7 +60,7 @@ Determines whether the banner should be displayed. Uses the `display_banner` set
 
 _(bool)_ Whether the banner should be displayed.
 
-## get_cookie_policy_url
+## `get_cookie_policy_url`
 
 Retrieves the URL to the cookie policy page. Can be filtered by the [`altis.consent.cookie_policy_url`](../Altis-Consent-Filter-Reference#altisconsentcookie_policy_url) filter.
 
