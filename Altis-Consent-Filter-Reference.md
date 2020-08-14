@@ -116,13 +116,21 @@ Whether to display the banner. This filter defaults to the value of the `display
 
 File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
 
+## `altis.consent.cookie_policy_url`
+
+The cookie policy page URL. Attempts to fetch from the saved option.
+
+### Parameters
+
+**`$cookie_policy_page_url`** _(string)_ The cookie policy page URL.
+
 ## `altis.consent.consent_updated_template_path`
 
 The template that displays the "preferences updated" messaging after it's been saved.
 
 ### Parameters
 
-**`$consent_updated_template_path`** The path to the consent updated template.
+**`$consent_updated_template_path`** _(string)_ The path to the consent updated template.
 
 ### Source
 
@@ -134,7 +142,7 @@ The message that displays in the `consent-banner.php` template if no consent opt
 
 ### Parameters
 
-**`$no_option_saved_message`** The message to output when no consent option has been saved.
+**`$no_option_saved_message`** _(string)_ The message to output when no consent option has been saved.
 
 ### Source
 
