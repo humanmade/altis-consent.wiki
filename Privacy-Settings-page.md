@@ -10,7 +10,7 @@ The first section focuses on the Privacy Policy page itself. The text above expl
 
 ## Display Cookie Consent Banner
 
-The next several controls cover data retention and cookie consent. The first one simply determines whether or not to display a consent banner on the site. This is a global control, but it can be configured in the code if there are specific pages that should or should not display the banner. By default, selecting the "Display Consent Banner" option will display the banner on all pages until consent has been given.
+The next several controls cover data retention and cookie consent. The first one simply determines whether or not to display a consent banner on the site. This is a global control, but it can be configured in the code if there are specific pages that should or should not display the banner. By default, selecting the "Display Consent Banner" option will display the banner on all pages until consent has been given. If you do not want or need to display a consent banner on your site, this can be set to "Do not display banner" and the other controls around cookie consent on this page can be disregarded.
 
 ![Display Consent Banner setting](https://raw.githubusercontent.com/wiki/humanmade/altis-consent/images/Altis_Consent_Display_Cookie_Consent_Banner.png)
 
