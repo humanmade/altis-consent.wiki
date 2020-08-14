@@ -26,3 +26,7 @@ Out of the box, the Consent module handles all first-party cookies and local sto
 In addition, a robust templating system and dozens of filters allow development teams to fully customize the options or the display of the banner, or only customize certain specific elements, based on a site's needs.
 
 ## What about third-party cookies?
+The API allows management of third party cookies if it is configured so. Refer Developer Docs to see how this can be done. 
+
+## Will Altis track my user data through its personalization features?
+Altis' personalization features track user data that comprise first-party cookies and those will be treated as explained above.  
