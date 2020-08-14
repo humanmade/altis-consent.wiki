@@ -8,10 +8,10 @@
 
 Altis Consent module provides a website administrator(you) with a centralized and consistent way of obtaining data privacy consent from their website's users/visitors. Data privacy consent refers to how user data is tracked, collected, or stored on a website. 
 
-### Web Cookies:
-A website uses cookies to track user behaviour on the website. Web cookies can be of three types: session, persistent and third party. Depending on their function, these cookies can further be categorized into functional or operational cookies, marketing or personalized cookies, third party cookies and their sub-categories. While functional cookies are necessary for a smooth user experience, other cookies such as marketing cookies that track user preferences are not essential for a website's performance. General Data Protection Regulation (GDPR) that governs user data privacy and protection stipulates that businesses require appropriate consent from website visitors before they are served any such cookies. 
+### Web Cookies
+A website uses cookies to track user behaviour on the website. Web cookies can be of three types: session, persistent and third party. Depending on their function, these cookies can further be categorized into functional or operational cookies, marketing or personalized cookies, third party cookies and their sub-categories. While functional cookies are necessary for a smooth user experience, other cookies, such as marketing cookies that track user preferences, are not essential for a website's performance. General Data Protection Regulation (GDPR) governs user data privacy and protection and stipulates that businesses require appropriate consent from website visitors before they are served any such cookies. 
 
-Thus, we created this module to help you readily obtain consent from your website users for various cookies that will be served on your website. With the features available in this module, a website's visitor will be able to control the _types_ of data or cookies that can be stored and shared if you choose to offer that level of control.
+We created this module to help you readily obtain consent from your website users for various cookies that will be served on your website. With the features available in this module, a website's visitor will be able to control the _types_ of data or cookies that can be stored and shared if you choose to offer that level of control.
         
 ## How does it work?
 
