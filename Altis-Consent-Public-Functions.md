@@ -66,7 +66,6 @@ Retrieves the URL to the cookie policy page. Can be filtered by the [`altis.cons
 
 * Uses [`Settings\get_consent_option`](#settingsget_consent_option)
 * Uses [`get_post_type`](http://developer.wordpress.org/reference/functions/get_post_type/)
-* Uses [`get_permalink`](http://developer.wordpress.org/reference/functions/get_permalink/)
 * Uses [`get_page_uri`](http://developer.wordpress.org/reference/functions/get_page_uri/)
 
 ### Return
