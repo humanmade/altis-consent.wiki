@@ -13,6 +13,9 @@ A website uses cookies to track user behaviour on the website. Web cookies can b
 
 We created this module to help you readily obtain consent from your website users for various cookies that will be served on your website. With the features available in this module, a website's visitor will be able to control the _types_ of data or cookies that can be stored and shared if you choose to offer that level of control.
         
+## Why should I use it?
+To keep up with the GDPR regulations and your company's privacy and cookie policies. GDPR regulations mandate that businesses need user consent before they can collect or track any visitor data. This tool helps you create a cookie consent banner out of the box. With the banner options, a user can choose to select the cookies (data) that can be collected by the website. The module lets you manage first party and third party cookies.    
+
 ## How does it work?
 
 Altis Consent is an API that is designed to handle how cookies and other types of data stored locally on a user's computer are registered in the code. By creating a registry of cookies and local storage, and defining what those cookies are used for, the API allows the software to intelligently use only those cookies that a user has granted access to. 
