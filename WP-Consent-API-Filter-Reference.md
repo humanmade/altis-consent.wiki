@@ -124,7 +124,7 @@ File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-
 
 ## `wp_consent_api_registered_{$plugin}`
 
-A plugin registered with the consent API. Using this filter to add your plugin to the list allows [`consent_api_registered`](../WP-Consent-API-Function-Reference#consent_api_registered) checks to return `true` appropriately.
+A plugin registered with the consent API. Using this filter to add your plugin to the list allows [`consent_api_registered`](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Function-Reference#consent_api_registered) checks to return `true` appropriately.
 
 ### Example
 
@@ -149,7 +149,7 @@ Cookie expiration in days.
 
 **`$cookie_expiration_days`** _(int)_ Cookie expiration in days. 
 
-**Note:** This is set in Altis Consent by the [Cookie Expiration setting](../Privacy-Settings-page#cookie-expiration) and enforced by the [`register_cookie`](../Altis-Consent-Public-Functions#register_cookie) function. This filter should not be used directly.
+**Note:** This is set in Altis Consent by the [Cookie Expiration setting](https://github.com/humanmade/altis-consent/wiki/Privacy-Settings-page#cookie-expiration) and enforced by the [`register_cookie`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Public-Functions#register_cookie) function. This filter should not be used directly.
 
 ### Source
 
