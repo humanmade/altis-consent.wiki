@@ -1,17 +1,17 @@
 [**Home**](https://github.com/humanmade/altis-consent/wiki)
-***
-### User Docs
+---
+**User Docs**
 ---
 [Privacy Settings](https://github.com/humanmade/altis-consent/wiki/Privacy-Settings-page)  
 ---
 [WP Consent API](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API) 
-***
-### Developer Docs
+---
+**Developer Docs**
 ---
 [Function Reference](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Public-Functions)  
 ---
 [Filter Reference](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference)  
 ---
 [Template Architecture](https://github.com/humanmade/altis-consent/wiki/Banner-template-architecture)  
-***
-### WP Consent API Docs
+---
+**WP Consent API Docs**
