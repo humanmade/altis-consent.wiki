@@ -1,3 +1,5 @@
+<div class="wiki-pages-box" role="navigation">
+<div class="Box Box--condensed box-shadow">
 <ul class="list-style-none">
 <li class="Box-row">
 <a href="https://github.com/humanmade/altis-consent/wiki">Home</a>
@@ -12,3 +14,5 @@
 [Template Architecture](https://github.com/humanmade/altis-consent/wiki/Banner-template-architecture)  
 **WP Consent API Docs**  
 </ul>
+</div>
+</div>
