@@ -125,3 +125,7 @@ Retrieve the cookie info for a specific cookie, or for all cookies registered wi
 ### Parameters
 
 **`$name`** _(string|bool)_ The cookie name. Defaults to `false` which returns all cookies.
+
+### Return
+
+_(array)_ An array of cookie info.
