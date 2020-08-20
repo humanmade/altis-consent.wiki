@@ -119,3 +119,16 @@ add_filter( 'wp_consent_api_registered_' . plugin_basename( __FILE__ ), '__retur
 
 File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
 
+## `wp_cookie_expiration`
+
+Cookie expiration in days.
+
+### Parameters
+
+**`$cookie_expiration_days`** _(int)_ Cookie expiration in days. 
+
+**Note:** This is set in Altis Consent by the [Cookie Expiration setting](../Privacy-Settings-page#cookie-expiration) and enforced by the [`register_cookie`](../Altis-Consent-Public-Functions#register_cookie) function. This filter should not be used directly.
+
+### Source
+
+File: [`wp-consent-level-api/config.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/config.php)
