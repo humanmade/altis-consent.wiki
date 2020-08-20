@@ -10,3 +10,5 @@
 * [**Template Architecture**](https://github.com/humanmade/altis-consent/wiki/Banner-template-architecture)  
 ---
 **WP Consent API Docs**
+* [**Function Reference**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Function-Reference)
+* [**Filter Reference**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Filter-Reference)
