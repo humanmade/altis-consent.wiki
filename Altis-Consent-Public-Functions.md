@@ -2,7 +2,7 @@
 
 ## `load_consent_banner`
 
-Loads the templates used to display the cookie consent banner. The path to the banner can be customized using the [`altis.consent.consent_banner_path`](../Altis-Consent-Filter-Reference#altisconsentconsent_banner_path) filter.
+Loads the templates used to display the cookie consent banner. The path to the banner can be customized using the [`altis.consent.consent_banner_path`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentconsent_banner_path) filter.
 
 * Uses [`load_template`](https://developer.wordpress.org/reference/functions/load_template/)
 * Uses [`cookie_consent_saved`](#consent_cookie_saved)
@@ -35,7 +35,7 @@ _(bool)_ Returns true if consent has been given previously and the consent cooki
 
 ## `get_consented_categories`
 
-Gets an array of cookie consent categories that have consent. An list of categories that are considered to be _always allowed_ can be filtered using the [`altis.consent.allowlisted_categories`](../Altis-Consent-Filter-Reference#altisconsentallowlisted_categories) filter. The default categories that are always allowed are `functional` and `statistics-anonymous`.
+Gets an array of cookie consent categories that have consent. An list of categories that are considered to be _always allowed_ can be filtered using the [`altis.consent.allowlisted_categories`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentallowlisted_categories) filter. The default categories that are always allowed are `functional` and `statistics-anonymous`.
 
 * Uses [`WP_CONSENT_API`]()
 * Uses [`wp_has_consent`](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Function-Reference#wp_has_consent)
@@ -86,7 +86,7 @@ add_action( 'plugins_loaded', 'register_cookies' );
 
 ## `should_display_banner`
 
-Determines whether the banner should be displayed. Uses the `display_banner` setting defined in the admin but can be filtered by using the [`altis.consent.should_display_banner`](../Altis-Consent-Filter-Reference#altisconsentshould_display_banner) filter.
+Determines whether the banner should be displayed. Uses the `display_banner` setting defined in the admin but can be filtered by using the [`altis.consent.should_display_banner`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentshould_display_banner) filter.
 
 * Uses [`Settings\get_consent_option`](#settingsget_consent_option)
 
@@ -106,7 +106,7 @@ function load_consent_banner() {
 
 ## `get_cookie_policy_url`
 
-Retrieves the URL to the cookie policy page. Can be filtered by the [`altis.consent.cookie_policy_url`](../Altis-Consent-Filter-Reference#altisconsentcookie_policy_url) filter.
+Retrieves the URL to the cookie policy page. Can be filtered by the [`altis.consent.cookie_policy_url`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentcookie_policy_url) filter.
 
 * Uses [`Settings\get_consent_option`](#settingsget_consent_option)
 * Uses [`get_post_type`](http://developer.wordpress.org/reference/functions/get_post_type/)
@@ -152,7 +152,7 @@ $cookie_expiration = Altis\Consent\Settings\get_consent_option( 'cookie_expirati
 
 **Note:** Defined in the `Altis\Consent\Settings` namespace.
 
-Gets the default banner message. Filterable with the [`altis.consent.default_banner_message`](../Altis-Consent-Filter-Reference#altisconsentdefault_banner_message) filter.
+Gets the default banner message. Filterable with the [`altis.consent.default_banner_message`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentdefault_banner_message) filter.
 
 ### Return
 
