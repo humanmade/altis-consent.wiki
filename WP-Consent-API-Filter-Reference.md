@@ -34,9 +34,23 @@ An array of available consent categories. Default list of categories is `functio
 
 File: [`wp-consent-level-api/config.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/config.php)
 
+### Example
+```php
+add_filter( 'wp_consent_categories', function( $categories ) {
+    // Remove the 'preferences' category.
+    unset( $categories['preferences'] );
+
+    // Add a new consent category.
+    $categories[] = 'experience-blocks';
+
+    return $categories;
+} );
+```
+
 ## `wp_get_consent_type`
 
-The active consent type, e.g. `optin` or `optout`. Sets the consent type to be used on the site.
+The active consent type, e.g. `optin` or `optout`. Sets the consent type to be used on the site.   
+**Note:** By default, Altis Consent sets this to `optin`.
 
 ### Parameters
 
@@ -45,6 +59,14 @@ The active consent type, e.g. `optin` or `optout`. Sets the consent type to be u
 ### Source
 
 File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
+
+### Example
+```php
+// Set the consent type to "optout".
+add_filter( 'wp_get_consent_type', function () {
+    return 'optout';
+} );
+```
 
 ## `wp_has_consent`
 
