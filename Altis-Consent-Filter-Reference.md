@@ -104,6 +104,12 @@ The path to the consent banner template. Within the Altis Consent module, this t
 
 File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
 
+### Example
+```php
+// Override the default consent banner templates.
+add_filter( 'altis.consent.consent_banner_path', __DIR__ . '/path/to/your/template.php' );
+```
+
 ## `altis.consent.should_display_banner`
 
 Whether to display the banner. This filter defaults to the value of the `display_banner` setting, or `false` if that's not set. Using this filter allows you to hijack the display of the banner based on external logic.
@@ -115,6 +121,24 @@ Whether to display the banner. This filter defaults to the value of the `display
 ### Source
 
 File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
+
+### Example
+```php
+add_filter( 'altis.consent.should_display_banner', function ( bool $display_banner ) : bool {
+    // Don't display if the page ID is 10.
+    if ( is_page( 10 ) ) {
+        return false;
+    }
+
+    // Don't display on 404 pages.
+    if ( is_404() ) {
+        return false;
+    }
+
+    // Return whatever the expected, global result should be.
+    return $display_banner;
+} );
+```
 
 ## `altis.consent.cookie_policy_url`
 
