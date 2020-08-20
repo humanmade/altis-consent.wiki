@@ -1,4 +1,4 @@
-**[Home]**(https://github.com/humanmade/altis-consent/wiki)
+[**Home**](https://github.com/humanmade/altis-consent/wiki)
 ***
 ### User Docs
 ---
