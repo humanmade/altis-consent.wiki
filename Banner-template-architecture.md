@@ -1,12 +1,12 @@
 ## Overview
 
-The Altis Consent module comes with a default banner that can be customized via the [filters](../Altis-Consent-Filter-Reference) provided for the messaging and button text. However, those templates can be replaced entirely or only specific templates can be replaced by your own in a theme or plugin.
+The Altis Consent module comes with a default banner that can be customized via the [filters](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference) provided for the messaging and button text. However, those templates can be replaced entirely or only specific templates can be replaced by your own in a theme or plugin.
 
 The default banner templates are located in the `/tmpl` directory. 
 
 ## Overriding the default templates
 
-Overriding the default templates is easy. You can either override all of them using the [`altis.consent.consent_banner_path` filter](../Altis-Consent-Filter-Reference#altisconsentconsent_banner_path) and defining the path to your main consent banner template file. Or you can override individual templates, keeping the others, by using the filters for the given template path (see below).
+Overriding the default templates is easy. You can either override all of them using the [`altis.consent.consent_banner_path` filter](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentconsent_banner_path) and defining the path to your main consent banner template file. Or you can override individual templates, keeping the others, by using the filters for the given template path (see below).
 
 ### Example
 
@@ -22,7 +22,7 @@ add_filter( 'altis.consent.cookie_preferences_template_path', get_template_direc
 
 ### `consent-banner.php`
 
-The main template file is [`tmpl/consent-banner.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/consent-banner.php). This file path can be customized with the [`altis.consent.consent_banner_path` filter](../Altis-Consent-Filter-Reference#altisconsentconsent_banner_path) and is loaded with the [load_consent_banner](../Altis-Consent-Public-Functions#load_consent_banner) function. 
+The main template file is [`tmpl/consent-banner.php`](https://github.com/humanmade/altis-consent/blob/master/tmpl/consent-banner.php). This file path can be customized with the [`altis.consent.consent_banner_path` filter](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentconsent_banner_path) and is loaded with the [load_consent_banner](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Public-Functions#load_consent_banner) function. 
 
 This template loads the [`consent-updated`](#consent-updatedphp), [`cookie-preferences`](#cookie-preferencesphp) (if applicable), and [`button-row`](#button-rowphp) templates.
 
