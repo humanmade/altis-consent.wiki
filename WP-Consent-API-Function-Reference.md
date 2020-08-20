@@ -56,6 +56,14 @@ Checks whether consent has been allowed for a given consent category.
 
 _(bool)_ Whether consent has been allowed for the category.
 
+### Example
+```php
+// Check if a user has given consent for marketing cookies.
+if ( wp_has_consent( 'marketing' ) ) {
+    // do marketing stuff
+}
+```
+
 ## `wp_consent_api_cookie_expiration`
 
 Retrieves the cookie expiration.
