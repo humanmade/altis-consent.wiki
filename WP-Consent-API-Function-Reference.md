@@ -100,7 +100,7 @@ _(bool)_ Whether the plugin has been registered with the Consent API.
 
 Register a cookie with the WP Consent API.
 
-**Note:** This function is superseded in Altis Consent by [`register_cookie`](../Altis-Consent-Public-Functions#register_cookie). Direct calls to `wp_add_cookie_info` should not be made.
+**Note:** This function is superseded in Altis Consent by [`register_cookie`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Public-Functions#register_cookie). Direct calls to `wp_add_cookie_info` should not be made.
 
 ### Parameters
 
