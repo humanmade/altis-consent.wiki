@@ -1,6 +1,5 @@
 [**Home**](https://github.com/humanmade/altis-consent/wiki)
-
----
+***
 **User Docs**
 * [**Privacy Settings**](https://github.com/humanmade/altis-consent/wiki/Privacy-Settings-page)  
 * [**WP Consent API**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API)  
