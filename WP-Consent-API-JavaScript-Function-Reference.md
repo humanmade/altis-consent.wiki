@@ -46,6 +46,10 @@ See: [`wp_get_cookie_info`](https://github.com/humanmade/altis-consent/wiki/WP-C
 
 _(string)_ The requested cookie information or an empty string if not registered with the Consent API.
 
+### Source
+
+File: [`wp-consent-level-api/assets/js/wp-consent-api.js`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/assets/js/wp-consent-api.js)
+
 ## `wp_set_consent`
 
 Set the consent for a cookie category.
@@ -57,3 +61,7 @@ See: [`wp_set_consent`](https://github.com/humanmade/altis-consent/wiki/WP-Conse
 **`category`** _(string)_ The category to set consent for.
 
 **`value`** _(string)_ The value to set the category consent to (e.g. `allow` or `deny`).
+
+### Source
+
+File: [`wp-consent-level-api/assets/js/wp-consent-api.js`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/assets/js/wp-consent-api.js)
