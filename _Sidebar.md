@@ -1,4 +1,5 @@
 [**Home**](https://github.com/humanmade/altis-consent/wiki)
+
 ---
 **User Docs**
 * [**Privacy Settings**](https://github.com/humanmade/altis-consent/wiki/Privacy-Settings-page)  
