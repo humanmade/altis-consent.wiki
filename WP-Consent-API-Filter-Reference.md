@@ -61,3 +61,61 @@ Whether a particular consent category is allowed.
 ### Source
 
 File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
+
+## `wp_consent_api_cookie_expiration`
+
+Consent cookie expiration in days¹.
+
+¹ _The default for this value calls a function named `cookie_expiration_days`. The description in the source code appears to be inaccurate and this actually returns cookie expiration in days as opposed to seconds as documented. I've created an issue for this in the repository ([rlankhorst/wp-consent-level-api#52](https://github.com/rlankhorst/wp-consent-level-api/issues/52)) and a PR to fix ([rlankhorst/wp-consent-level-api#53](https://github.com/rlankhorst/wp-consent-level-api/pull/53))._
+
+### Parameters
+
+**`$cookie_expiration_days`** _(int)_ The cookie expiration in days.
+
+### Source
+
+File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
+
+## `wp_set_consent_type`
+
+A consent category.
+
+### Parameters
+
+**`$category`** _(string)_ The consent category.
+
+### Source
+
+File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
+
+## `wp_set_consent_value`
+
+A valid consent value.
+
+### Parameters 
+
+**`$value`** _(string)_ The consent value (either `allow`, `deny` or a custom value that's been created).
+
+### Source
+
+File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
+
+## `wp_consent_api_registered_{$plugin}`
+
+A plugin registered with the consent API. Using this filter to add your plugin to the list allows [`consent_api_registered`](../WP-Consent-API-Function-Reference#consent_api_registered) checks to return `true` appropriately.
+
+### Example
+
+```php
+// Register this plugin with the consent API.
+add_filter( 'wp_consent_api_registered_' . plugin_basename( __FILE__ ), '__return_true' );
+```
+
+### Parameters
+
+**`$registered`** _(bool)_ The registered state of the plugin.
+
+### Source
+
+File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
+
