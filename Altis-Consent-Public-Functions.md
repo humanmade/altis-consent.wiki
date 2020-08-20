@@ -8,11 +8,27 @@ Loads the templates used to display the cookie consent banner. The path to the b
 * Uses [`cookie_consent_saved`](#consent_cookie_saved)
 * Uses [`should_display_banner`](#should_display_banner)
 
+### Example
+```php
+function render_consent_banner() : string {
+    ob_start();
+    load_consent_banner();
+    return ob_get_clean();
+}
+```
+
 ## `consent_cookie_saved`
 
 Checks if the client machine has any stored `wp_consent_*` cookies.
 
 * Uses [`WP_CONSENT_API`]()
+
+### Example
+```php
+if ( ! Altis\Consent\cookie_consent_saved() ) {
+    // do something if there are no valid consent cookies
+}
+```
 
 ### Return
 _(bool)_ Returns true if consent has been given previously and the consent cookie is not expired.
@@ -22,7 +38,16 @@ _(bool)_ Returns true if consent has been given previously and the consent cooki
 Gets an array of cookie consent categories that have consent. An list of categories that are considered to be _always allowed_ can be filtered using the [`altis.consent.allowlisted_categories`](../Altis-Consent-Filter-Reference#altisconsentallowlisted_categories) filter. The default categories that are always allowed are `functional` and `statistics-anonymous`.
 
 * Uses [`WP_CONSENT_API`]()
-* Uses [`wp_has_consent`]()
+* Uses [`wp_has_consent`](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Function-Reference#wp_has_consent)
+
+### Example
+```php
+if ( in_array( $category, Altis\Consent\get_consented_categories(), true ) ) {
+    // do something if the category has been consented to
+} else {
+    // do something else
+}
+```
 
 ### Return
 _(array)_ Returns an array of all the cookie categories for which consent has been given.
@@ -39,7 +64,7 @@ Wraps around `wp_add_cookie_info` to pass in intelligent defaults as well as ens
 - `plugin_or_service` _(string)_ (Required) Plugin or service that sets cookie (e.g. Google Maps).
 - `category` _(string)_  (Required) One of `'functional'`, `'preferences'`, `'statistics-anonymous'`, `'statistics'`, or `'marketing'`.
 - `function` _(string)_ What the cookie is meant to do (e.g. 'Store a unique User ID').
-- `collected_personal_data` _(string)_ Type of personal data that is collected. Only needs to be filled in if `is_personal_data` is `true`.
+- `collected_personal_data` _(string)_ Type of personal data that is collected.
 - `member_cookie` _(bool)_ Whether the cookie is relevant for members of the site only.
 - `administrator_cookie` _(bool)_ Whether the cookie is relevant for administrators only.
 - `type` _(string)_ One of `'HTTP'`, `'LOCALSTORAGE'`, or `'API'`.
@@ -48,7 +73,16 @@ Wraps around `wp_add_cookie_info` to pass in intelligent defaults as well as ens
 * Uses [`Settings\get_consent_option`](#settingsget_consent_option)
 * Uses [`wp_parse_args`](https://developer.wordpress.org/reference/functions/wp_parse_args/)
 * Uses [`WP_Error`](https://developer.wordpress.org/reference/classes/wp_error/)
-* Uses [`wp_add_cookie_info`]()
+* Uses [`wp_add_cookie_info`](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Function-Reference#wp_add_cookie_info)
+
+### Example
+
+```php
+function register_cookies() {
+    Altis\Consent\register_cookie( 'AMP_token', 'AMP', 'marketing', __( 'Session' ), __( 'Store a unique user id.') );
+}
+add_action( 'plugins_loaded', 'register_cookies' );
+```
 
 ## `should_display_banner`
 
@@ -59,6 +93,16 @@ Determines whether the banner should be displayed. Uses the `display_banner` set
 ### Return
 
 _(bool)_ Whether the banner should be displayed.
+
+### Example
+```php
+function load_consent_banner() {
+    // Check if we need to load the banner.
+    if ( ! consent_cookie_saved() && should_display_banner() ) {
+            load_template( plugin_dir_path( __DIR__ ) . 'tmpl/consent-banner.php' );
+    }
+}
+```
 
 ## `get_cookie_policy_url`
 
@@ -71,6 +115,15 @@ Retrieves the URL to the cookie policy page. Can be filtered by the [`altis.cons
 ### Return
 
 _(string)_ The cookie policy page URL.
+
+### Example
+```php
+<div class="cookie-consent-policy">
+    <a href="<?php echo esc_url( Altis\Consent\get_cookie_policy_url() ); ?>">
+        <?php esc_html__( 'Read our cookie policy', 'altis-consent' ) ); ?>
+    </a>
+</div>
+```
 
 ## `Settings\get_consent_option`
 
@@ -90,6 +143,11 @@ Get a specific consent option, if one exists. If no parameters are passed, retur
 
 _(mixed)_ The value for the requested option, or an array of all `cookie_consent_options` if nothing was passed.
 
+### Example
+```php
+$cookie_expiration = Altis\Consent\Settings\get_consent_option( 'cookie_expiration', 30 );
+```
+
 ## `Settings\get_default_banner_message`
 
 **Note:** Defined in the `Altis\Consent\Settings` namespace.
@@ -99,3 +157,12 @@ Gets the default banner message. Filterable with the [`altis.consent.default_ban
 ### Return
 
 _(string)_ The default cookie consent banner message.
+
+### Example
+```php
+use Altis\Consent\Settings;
+
+if ( ! Settings\get_consent_option( 'banner_message' ) ) {
+    echo wp_kses_post( Settings\get_default_banner_message() );
+}
+```
