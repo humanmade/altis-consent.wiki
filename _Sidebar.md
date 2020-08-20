@@ -11,4 +11,5 @@
 ---
 **WP Consent API Docs**
 * [**Function Reference**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Function-Reference)
+* [**JavaScript Function Reference**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-JavaScript-Function-Reference)
 * [**Filter Reference**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Filter-Reference)
