@@ -106,6 +106,20 @@ If new policy pages should be created on a settings page using `render_secondary
 
 File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
 
+## `altis.consent.admin_secondary_button_name`
+
+The HTML name of the button being created. The default is `create_policy_page` because that's what is used in the settings namespace. However, this function could be used to create other types of buttons with unique names by using the filter.
+
+Used by [`render_secondary_button`]().
+
+### Parameters
+
+**`$admin_secondary_button_name`** _(string)_ The button element name value.
+
+### Source
+
+File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
+
 ## `altis.consent.consent_banner_path`
 
 The path to the consent banner template. Within the Altis Consent module, this template loads all the other templates. Overriding this setting allows you to create your own custom banner templates
