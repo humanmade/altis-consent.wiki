@@ -8,7 +8,7 @@ An array of always allowed consent categories.
 
 ### Source
 
-File: [`inc/namespace.php`](https://github.com/humanmade/altis-consent/blob/master/inc/namespace.php)
+File: [`inc/namespace.php`](https://github.com/humanmade/altis-consent/blob/master/inc/namespace.php)  
 File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
 
 ## `altis.consent.consent_settings_fields`
@@ -87,6 +87,20 @@ The default cookie consent banner message. This is the text that appears in the 
 ### Parameters
 
 **`$default_message`** _(string)_ The default cookie consent banner message.
+
+### Source
+
+File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
+
+## `altis.consent.allowed_policy_page_values`
+
+An array of allowed policy pages we can create. Used by [`render_secondary_button function`](). The default pages that can be created are `privacy_policy` and `cookie_policy`.
+
+If new policy pages should be created on a settings page using `render_secondary_button`, this filter must be used to allow those pages.
+
+### Parameters
+
+**`$allowed_policy_page_values`** _(array)_ An array of allowed policy page values.
 
 ### Source
 
