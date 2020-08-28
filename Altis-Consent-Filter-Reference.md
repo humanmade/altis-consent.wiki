@@ -190,6 +190,26 @@ The cookie policy page URL. Attempts to fetch from the saved option.
 
 **`$cookie_policy_page_url`** _(string)_ The cookie policy page URL.
 
+### Source
+
+File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
+
+## `altis.consent.default_cookie_policy_content`
+
+Filters the default content suggested for inclusion in a cookie policy.
+
+### Parameters
+
+**`$content`** _(string)_ The default policy content.
+
+**`$strings`** _(array)_ An array of cookie policy content strings.
+
+**`$blocks`** _(bool)_ Whether the content should be formatted for the block editor.
+
+### Source
+
+File: [`inc/cookie-policy.php`](https://github.com/humanmade/altis-consent/blob/master/inc/cookie-policy.php)
+
 ## `altis.consent.consent_updated_template_path`
 
 The template that displays the "preferences updated" messaging after it's been saved.
