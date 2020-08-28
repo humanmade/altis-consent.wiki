@@ -169,6 +169,8 @@ if ( ! Settings\get_consent_option( 'banner_message' ) ) {
 
 ## `Settings\render_secondary_button`
 
+**Note:** Defined in the Altis\Consent\Settings namespace.
+
 Display a secondary button.
 
 Used to create the Create Policy Page buttons, but can be filtered and used for other things.
