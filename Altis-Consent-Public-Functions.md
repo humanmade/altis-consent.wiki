@@ -166,3 +166,22 @@ if ( ! Settings\get_consent_option( 'banner_message' ) ) {
     echo wp_kses_post( Settings\get_default_banner_message() );
 }
 ```
+
+## `Settings\render_secondary_button`
+
+Display a secondary button.
+
+Used to create the Create Policy Page buttons, but can be filtered and used for other things.
+
+### Parameters
+
+**`$button_text`** _(string)_ The text to display in the button.
+
+**`$value`** _(string)_ The button value. On the settings page, this is used to determine the type of policy page the buttons create.
+
+**`$type`** _(string)_ The html button type. The default value is `'submit'`, and valid values are `'submit'`, `'reset'`, and `'button'`. Invalid values revert to `'submit'`.
+
+### Example
+```php
+Settings\render_secondary_button( __( 'Create Cookie Policy Page', 'altis-consent' ), 'cookie_policy' );
+```
