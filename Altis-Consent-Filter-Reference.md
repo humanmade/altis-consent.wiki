@@ -120,6 +120,20 @@ Used by [`render_secondary_button`]().
 
 File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
 
+## `altis.consent.use_block_editor`
+
+Whether we are using the block editor.
+
+This defaults to true, but if false, we omit the Gutenberg block support in the policy content.
+
+### Parameters
+
+**`$block_editor`** _(bool)_ True/false whether the site is using the block editor.
+
+### Source
+
+File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
+
 ## `altis.consent.consent_banner_path`
 
 The path to the consent banner template. Within the Altis Consent module, this template loads all the other templates. Overriding this setting allows you to create your own custom banner templates
