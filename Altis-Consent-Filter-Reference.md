@@ -106,20 +106,6 @@ If new policy pages should be created on a settings page using `render_secondary
 
 File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
 
-## `altis.consent.admin_secondary_button_name`
-
-The HTML name of the button being created. The default is `create_policy_page` because that's what is used in the settings namespace. However, this function could be used to create other types of buttons with unique names by using the filter.
-
-Used by [`render_secondary_button`]().
-
-### Parameters
-
-**`$admin_secondary_button_name`** _(string)_ The button element name value.
-
-### Source
-
-File: [`inc/settings.php`](https://github.com/humanmade/altis-consent/blob/master/inc/settings.php)
-
 ## `altis.consent.use_block_editor`
 
 Whether we are using the block editor.
