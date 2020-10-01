@@ -1,3 +1,4 @@
+<!-- // Hide this content, but keep it because it might be worth looking at later
 ## `wp_consent_types`
 
 An array of available consent types. Default consent types are `optin` and `optout`.
@@ -46,7 +47,7 @@ add_filter( 'wp_consent_categories', function( $categories ) {
     return $categories;
 } );
 ```
-
+// un-hide this because we use it -->
 ## `wp_get_consent_type`
 
 The active consent type, e.g. `optin` or `optout`. Sets the consent type to be used on the site.   
@@ -58,7 +59,7 @@ The active consent type, e.g. `optin` or `optout`. Sets the consent type to be u
 
 ### Source
 
-File: [`wp-consent-level-api/api.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/api.php)
+File: [`consent-api-js/inc/namespace.php`](https://github.com/humanmade/consent-api-js/blob/fork-source/inc/namespace.php)
 
 ### Example
 ```php
@@ -67,7 +68,7 @@ add_filter( 'wp_get_consent_type', function () {
     return 'optout';
 } );
 ```
-
+<!-- // continue hiding stuff
 ## `wp_has_consent`
 
 Whether a particular consent category is allowed.
@@ -154,3 +155,26 @@ Cookie expiration in days.
 ### Source
 
 File: [`wp-consent-level-api/config.php`](https://github.com/rlankhorst/wp-consent-level-api/blob/master/config.php)
+// leave these last few, which are new, and we use them -->
+
+## `wp_consent_api_waitfor_consent_hook`
+When the consent type (`optin` or `optout`) can be set dynamically, we can tell plugins to wait in the javascript until the consent type has been determined.
+
+###  Parameters
+
+**`$wait_for_consent`** _(bool)_ Whether to wait until consent type has been determined.
+
+### Source
+
+File [`altis-consent-js/inc/namespace.php`](https://github.com/humanmade/consent-api-js/blob/fork-source/inc/namespace.php)
+
+## `wp_consent_cookie_prefix`
+The cookie name/prefix of the consent cookie that the preferences are stored in.
+
+### Parameters
+
+**`$prefix`** _(string)_ The consent cookie prefix.
+
+### Source
+
+File [`altis-consent-js/inc/namespace.php`](https://github.com/humanmade/consent-api-js/blob/fork-source/inc/namespace.php)
