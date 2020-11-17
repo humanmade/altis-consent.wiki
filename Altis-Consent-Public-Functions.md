@@ -5,8 +5,7 @@
 Loads the templates used to display the cookie consent banner. The path to the banner can be customized using the [`altis.consent.consent_banner_path`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentconsent_banner_path) filter.
 
 * Uses [`load_template`](https://developer.wordpress.org/reference/functions/load_template/)
-* Uses [`cookie_consent_saved`](#consent_cookie_saved)
-* Uses [`should_display_banner`](#should_display_banner)
+* See [`altis.consent.consent_banner_path`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentconsent_banner_path)
 
 ### Example
 ```php
@@ -17,78 +16,12 @@ function render_consent_banner() : string {
 }
 ```
 
-## `consent_cookie_saved`
-
-Checks if the client machine has any stored `wp_consent_*` cookies.
-
-* Uses [`WP_CONSENT_API`]()
-
-### Example
-```php
-if ( ! Altis\Consent\cookie_consent_saved() ) {
-    // do something if there are no valid consent cookies
-}
-```
-
-### Return
-_(bool)_ Returns true if consent has been given previously and the consent cookie is not expired.
-
-## `get_consented_categories`
-
-Gets an array of cookie consent categories that have consent. An list of categories that are considered to be _always allowed_ can be filtered using the [`altis.consent.allowlisted_categories`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentallowlisted_categories) filter. The default categories that are always allowed are `functional` and `statistics-anonymous`.
-
-* Uses [`WP_CONSENT_API`]()
-* Uses [`wp_has_consent`](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Function-Reference#wp_has_consent)
-
-### Example
-```php
-if ( in_array( $category, Altis\Consent\get_consented_categories(), true ) ) {
-    // do something if the category has been consented to
-} else {
-    // do something else
-}
-```
-
-### Return
-_(array)_ Returns an array of all the cookie categories for which consent has been given.
-
-## `register_cookie`
-
-Wraps around `wp_add_cookie_info` to pass in intelligent defaults as well as ensuring that the consent cookie expiration matches the expiration set in the Altis Privacy options page.
-
-### Parameters
-
-**`$args`** _(array)_ An array of arguments to pass to `wp_add_cookie_info`. Accepted arguments are:
-
-- `name` _(string)_ (Required) The name of the cookie.
-- `plugin_or_service` _(string)_ (Required) Plugin or service that sets cookie (e.g. Google Maps).
-- `category` _(string)_  (Required) One of `'functional'`, `'preferences'`, `'statistics-anonymous'`, `'statistics'`, or `'marketing'`.
-- `function` _(string)_ What the cookie is meant to do (e.g. 'Store a unique User ID').
-- `collected_personal_data` _(string)_ Type of personal data that is collected.
-- `member_cookie` _(bool)_ Whether the cookie is relevant for members of the site only.
-- `administrator_cookie` _(bool)_ Whether the cookie is relevant for administrators only.
-- `type` _(string)_ One of `'HTTP'`, `'LOCALSTORAGE'`, or `'API'`.
-- `domain` _(string|bool)_ (Optional) Domain on which the cookie is set. Defaults to the current site URL.
-
-* Uses [`Settings\get_consent_option`](#settingsget_consent_option)
-* Uses [`wp_parse_args`](https://developer.wordpress.org/reference/functions/wp_parse_args/)
-* Uses [`WP_Error`](https://developer.wordpress.org/reference/classes/wp_error/)
-* Uses [`wp_add_cookie_info`](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Function-Reference#wp_add_cookie_info)
-
-### Example
-
-```php
-function register_cookies() {
-    Altis\Consent\register_cookie( 'AMP_token', 'AMP', 'marketing', __( 'Session' ), __( 'Store a unique user id.') );
-}
-add_action( 'plugins_loaded', 'register_cookies' );
-```
-
 ## `should_display_banner`
 
 Determines whether the banner should be displayed. Uses the `display_banner` setting defined in the admin but can be filtered by using the [`altis.consent.should_display_banner`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentshould_display_banner) filter.
 
 * Uses [`Settings\get_consent_option`](#settingsget_consent_option)
+* See [`altis.consent.should_display_banner`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentshould_display_banner)
 
 ### Return
 
@@ -98,9 +31,97 @@ _(bool)_ Whether the banner should be displayed.
 ```php
 function load_consent_banner() {
     // Check if we need to load the banner.
-    if ( ! consent_cookie_saved() && should_display_banner() ) {
+    if ( should_display_banner() ) {
             load_template( plugin_dir_path( __DIR__ ) . 'tmpl/consent-banner.php' );
     }
+}
+```
+
+## `cookie_prefix`
+
+Returns the default consent cookie prefix.
+
+* See [`altis.consent.cookie_prefix`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentcookie_prefix)
+
+### Return
+
+_(string)_ The consent cookie prefix. Defaults to `altis_consent`.
+
+### Example
+```php
+wp_localize_script( 'altis-consent', 'altisConsent', [
+    'cookiePrefix' => cookie_prefix(),
+] );
+```
+
+## `consent_types`
+
+Returns the active consent types. 
+
+* See [`altis.consent.types`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsenttypes)
+
+### Return
+
+_(array)_ The list of currently allowed consent types. Defaults are `optin` and `optout`.
+
+### Example
+```php
+wp_localize_script( 'altis-consent', 'altisConsent', [
+    'consentTypes' => consent_types(),
+] );
+```
+
+## `consent_categories`
+
+Returns a list of active consent categories.
+
+* See [`altis.consent.categories`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentcategories)
+
+### Return
+
+_(array)_ The list of currently allowed consent categories. Defaults are `functional`, `preferences`, `statistics`, `statistics-anonymous`, and `marketing`.
+
+### Example
+```php
+wp_localize_script( 'altis-consent', 'altisConsent', [
+    'categories' => consent_categories(),
+] );
+```
+
+## `consent_values`
+
+Returns a list of active possible consent values.
+
+* See [`altis.consent.values`](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference#altisconsentvalues)
+
+### Return
+
+_(array)_ A list of possible consent values. Defaults are `allow` and `deny`.
+
+### Example
+```php
+wp_localize_script( 'altis-consent', 'altisConsent', [
+    'values' => consent_values(),
+] );
+```
+
+## `validate_consent_item`
+
+Validates a consent item (either a consent _type_, _category_ or _value_).
+
+### Parameters
+
+**`$item`** _(string)_ The value to validate.
+**`$item_type`** _(string)_ The type of value to validate. Possible options are `types` (consent types, see [`consent_types`](#consent_types)), `categories` (consent categories, see [`consent_categories`](#consent_categories)), or `values` (consent values, see [`consent_values`](#consent_values)).
+
+### Return
+
+_(string|bool)_ The validated string or `false` if unable to validate. Triggers a warning if either the `$item_type` or the `$item` is invalid.
+
+### Example
+```php
+if ( ! Consent\validate_consent_item( $category, 'category' ) ) {
+	// Do something.
 }
 ```
 
