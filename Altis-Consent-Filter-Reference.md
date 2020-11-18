@@ -9,7 +9,6 @@ An array of always allowed consent categories.
 ### Source
 
 File: [`inc/namespace.php`](https://github.com/humanmade/altis-consent/blob/master/inc/namespace.php)  
-File: [`inc/functions.php`](https://github.com/humanmade/altis-consent/blob/master/inc/functions.php)
 
 ## `altis.consent.consent_settings_fields`
 
