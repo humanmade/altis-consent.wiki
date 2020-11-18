@@ -1,4 +1,4 @@
-The WordPress Consent API is a developer API to read and register consent categories, to allow consent management and other plugins to work together, improving compliance.
+The Consent API is a developer API to read and register consent categories, to allow consent management and other plugins to work together, improving compliance.
 
 ## How does it work?
 
@@ -10,7 +10,7 @@ Other consent types can be defined within the code.
 
 ### Consent categories
 
-The WP Consent API defines five consent categories by default:
+The Consent API defines five consent categories by default:
 
 * **statistics**
 
@@ -34,6 +34,6 @@ Cookies or any other form of local storage that can not be seen as statistics, s
 
 Additional consent categories can be defined within a site's code.
 
-## Is the WP Consent API part of WordPress?
+## Is the Consent API part of WordPress?
 
-As of the current version of WordPress (5.5), the WP Consent API is not a core component. It is a proposed feature that can be used independently in projects while inclusion into core is being discussed. Altis Consent builds on top of the WP Consent API feature plugin to enable consent management for our own first-party cookies and local storage as well as allowing projects built with Altis to manage cookie consent within their own applications.
+As of the current version of WordPress (5.5), the Consent API is not a core component. It is a proposed feature that can be used independently in projects while inclusion into core is being discussed. Altis Consent builds on top of the Consent API feature plugin to enable consent management for our own first-party cookies and local storage as well as allowing projects built with Altis to manage cookie consent within their own applications.
