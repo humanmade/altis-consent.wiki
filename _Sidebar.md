@@ -8,7 +8,3 @@
 * [**Function Reference**](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Public-Functions)  
 * [**Filter Reference**](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Filter-Reference)  
 * [**Template Architecture**](https://github.com/humanmade/altis-consent/wiki/Banner-template-architecture)  
----
-**WP Consent API Docs**
-* [**JavaScript Function Reference**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-JavaScript-Function-Reference)
-* [**Filter Reference**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API-Filter-Reference)
