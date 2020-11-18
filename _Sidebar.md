@@ -2,7 +2,7 @@
 ***
 **User Docs**
 * [**Privacy Settings**](https://github.com/humanmade/altis-consent/wiki/Privacy-Settings-page)  
-* [**Consent API**](https://github.com/humanmade/altis-consent/wiki/WP-Consent-API)  
+* [**Consent API**](https://github.com/humanmade/altis-consent/wiki/Consent-API)  
 ---
 **Developer Docs**
 * [**Function Reference**](https://github.com/humanmade/altis-consent/wiki/Altis-Consent-Public-Functions)  
