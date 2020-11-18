@@ -167,6 +167,70 @@ add_filter( 'altis.consent.should_display_banner', function ( bool $display_bann
 } );
 ```
 
+## `altis.consent.cookie_prefix`
+
+The consent cookie prefix.
+
+**Note:** The actual consent cookies will add an underscore (`_`) automatically between the prefix and the consent category.
+
+### Parameters
+
+**`$cookie_prefix`** _(string)_ The consent cookie prefix. Default is `altis_consent`.
+
+### Example
+```php
+add_filter( 'altis.consent.cookie_prefix', function() {
+    return 'some_other_prefix';
+} );
+```
+
+## `altis.consent.types`
+
+The allowed consent types.
+
+### Parameters
+
+**`$types`** _(array)_ The list of consent types. Defaults are `optin` and `optout`.
+
+### Example
+```php
+add_filter( 'altis.consent.types', function( $types ) {
+    $types[] = 'none';
+    return $types;
+} );
+
+## `altis.consent.categories`
+
+The allowed consent categories.
+
+### Parameters
+
+**`$categories`** _(array)_ The list of consent categories. Defaults are `functional`, `preferences`, `statistics`, `statistics-anonymous`, `marketing`.
+
+### Example
+```php
+add_filter( 'altis.consent.categories', function( $categories ) {
+    $categories[] = 'personalization';
+    return $categories;
+} );
+```
+
+## `altis.consent.values`
+
+The possible consent values.
+
+### Parameters
+
+**`$values`** _(array)_ The list of consent values. Defaults are `allow`, `deny`.
+
+### Example
+```php
+add_filter( 'altis.consent.values', function( $values ) {
+    $values[] = 'other';
+    return $values;
+} );
+```
+
 ## `altis.consent.cookie_policy_url`
 
 The cookie policy page URL. Attempts to fetch from the saved option.
